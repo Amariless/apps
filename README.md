@@ -1,83 +1,95 @@
-# Apps
+<p align="center">
+  <img src="assets/covers/apps.png" alt="Apps: free apps that I make and use every day" width="100%">
+</p>
 
-Apps I make and use every day: notes, music, files, messaging, creative tools and a couple of apps for your phone. They're all free. Each one has its own page with downloads, instructions and release notes.
+<p align="center">
+  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/all.json" alt="Installer downloads of all the apps">
+</p>
 
-| | App | What it is | Windows | Linux | macOS | Android |
-|:-:|---|---|:-:|:-:|:-:|:-:|
-| <img src="assets/icons/onyx.png" width="40"> | [**Onyx**](https://github.com/Amariless/Onyx-releases) | The comfort of Notion, in notes that live on your computer | ✓ | ✓ | — | ✓ |
-| <img src="assets/icons/socialite.png" width="40"> | [**Socialite**](https://github.com/Amariless/Socialite-Releases) | Your chats and social networks in one window, with profiles | ✓ | ✓ | — | — |
-| <img src="assets/icons/waypoint.png" width="40"> | [**Waypoint Explorer**](https://github.com/Amariless/waypoint-explorer-releases) | A file manager that does what others leave to you | — | ✓ | — | — |
-| <img src="assets/icons/sonora.png" width="40"> | [**Sonora**](https://github.com/Amariless/Sonora-releases) | A music player for the songs you own | ✓ | ✓ | — | — |
-| <img src="assets/icons/inkling.png" width="40"> | [**Inkling**](https://github.com/Amariless/Inkling-releases) | A fast, light notepad for Markdown and plain text | ✓ | ✓ | — | — |
-| <img src="assets/icons/atelier.png" width="40"> | [**Atelier**](https://github.com/Amariless/Atelier-releases) | A creative toolbox for your desktop | ✓ | ✓ | — | — |
-| <img src="assets/icons/atelier-mobile.png" width="40"> | [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | A Swiss Army knife for your phone | — | — | — | ✓ |
-| <img src="assets/icons/wakeup.png" width="40"> | [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | — | ✓ |
-| <img src="assets/icons/emojify.png" width="40"> | [**Emojify**](https://github.com/Amariless/Emojify-releases) | An emoji picker for KDE Plasma | — | ✓ | — | — |
+No ads and no accounts to create. Each app has its own page with downloads, instructions and release notes.
 
----
+<div align="center">
+
+| | App | What it is | Windows | Linux | Android |
+|:-:|---|---|:-:|:-:|:-:|
+| <img src="assets/icons/sonora.png" width="36" alt=""> | [**Sonora**](https://github.com/Amariless/Sonora) | A music player for the songs you own | ✓ | ✓ | — |
+| <img src="assets/icons/atelier.png" width="36" alt=""> | [**Atelier**](https://github.com/Amariless/Atelier) | A workshop of tools for your computer | ✓ | ✓ | — |
+| <img src="assets/icons/linux-store.png" width="36" alt=""> | [**Linux Store**](https://github.com/Amariless/Linux-Store) | One store for everything you install on Linux | — | ✓ | — |
+| <img src="assets/icons/onyx.png" width="36" alt=""> | [**Onyx**](https://github.com/Amariless/Onyx) | Connected notes in plain Markdown files | ✓ | ✓ | ✓ |
+| <img src="assets/icons/waypoint.png" width="36" alt=""> | [**Waypoint Explorer**](https://github.com/Amariless/Waypoint-Explorer) | A fast file manager for Linux | — | ✓ | — |
+| <img src="assets/icons/inkling.png" width="36" alt=""> | [**Inkling**](https://github.com/Amariless/Inkling) | A tabbed notepad that never loses what you write | ✓ | ✓ | — |
+| <img src="assets/icons/emojify.png" width="36" alt=""> | [**Emojify**](https://github.com/Amariless/Emojify) | Type any emoji with one shortcut | ✓ | ✓ | — |
+| <img src="assets/icons/socialite.png" width="36" alt=""> | [**Socialite**](https://github.com/Amariless/Socialite) | Your chats and social apps in one window | ✓ | ✓ | — |
+| <img src="assets/icons/atelier-mobile.png" width="36" alt=""> | [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | Small everyday tools for Android, in one app | — | — | ✓ |
+| <img src="assets/icons/wakeup.png" width="36" alt=""> | [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | ✓ |
+
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Onyx-releases"><img src="assets/screenshots/onyx.png" alt="Onyx"></a>
-      <h3><img src="assets/icons/onyx.png" width="24" align="top"> Onyx</h3>
-      <p>A notes app with everything that makes Notion comfortable: blocks, pages inside pages, databases, a graph of your ideas. Every page is a plain Markdown file in a folder you own, and it opens Obsidian vaults as they are.</p>
-      <p><b>Windows · Linux · Android</b> — <a href="https://github.com/Amariless/Onyx-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Sonora"><img src="assets/covers/sonora.png" alt="Sonora: A music player for the songs you own" width="100%"></a>
+      <p>Point it at your music folder and it builds the library by itself. Synced lyrics, a full-screen cinema mode, a console mode for the sofa, smart playlists and themes that change the whole window, Winamp skins included. Works offline, with no account.</p>
+      <p><b>Windows · Linux</b><br><a href="https://github.com/Amariless/Sonora">Download</a> · <a href="https://github.com/Amariless/Sonora-source">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Socialite-Releases"><img src="assets/screenshots/socialite.png" alt="Socialite"></a>
-      <h3><img src="assets/icons/socialite.png" width="24" align="top"> Socialite</h3>
-      <p>WhatsApp, Telegram, Discord, Instagram and 35+ more in one desktop app. Separate profiles for work and personal life, any website as a custom tab, and you stay logged in.</p>
-      <p><b>Windows · Linux</b> — <a href="https://github.com/Amariless/Socialite-Releases">Download</a></p>
+      <a href="https://github.com/Amariless/Atelier"><img src="assets/covers/atelier.png" alt="Atelier: A workshop of tools for your computer" width="100%"></a>
+      <p>Convert files, work with PDFs, download and tag music, plan a game or a film, keep a focus timer, sync folders with your phone and look after the system. Pick only the tools you want; nothing is uploaded to a website.</p>
+      <p><b>Windows · Linux</b><br><a href="https://github.com/Amariless/Atelier">Download</a> · <a href="https://github.com/Amariless/Atelier-source">Source code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/waypoint-explorer-releases"><img src="assets/screenshots/waypoint.png" alt="Waypoint Explorer"></a>
-      <h3><img src="assets/icons/waypoint.png" width="24" align="top"> Waypoint Explorer</h3>
-      <p>Rename any app on your system, keep related files grouped together, leave notes on files and see your installed apps and games right in Downloads. Plus tabs, split view and archives as folders.</p>
-      <p><b>Linux</b> — <a href="https://github.com/Amariless/waypoint-explorer-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Linux-Store"><img src="assets/covers/linux-store.png" alt="Linux Store: One store for everything you install on Linux" width="100%"></a>
+      <p>Finds, installs and updates apps from your distribution, Flathub, GitHub and itch.io. If an app is in several places you see one card and choose where it comes from, with its signature checked before installing.</p>
+      <p><b>Linux</b><br><a href="https://github.com/Amariless/Linux-Store">Download</a> · <a href="https://github.com/Amariless/Linux-Store-source">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Sonora-releases"><img src="assets/screenshots/sonora.png" alt="Sonora"></a>
-      <h3><img src="assets/icons/sonora.png" width="24" align="top"> Sonora</h3>
-      <p>Synced lyrics, a full-screen cinema mode with visualizations, smart playlists and themes down to the last detail, even Winamp skins. Fast, offline and made for the music you own.</p>
-      <p><b>Windows · Linux</b> — <a href="https://github.com/Amariless/Sonora-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Onyx"><img src="assets/covers/onyx.png" alt="Onyx: Connected notes in plain Markdown files" width="100%"></a>
+      <p>A block editor with pages inside pages, tables, links between notes and a graph of your ideas. Every page is a Markdown file in a folder you own, and it opens Obsidian vaults as they are.</p>
+      <p><b>Windows · Linux · Android</b><br><a href="https://github.com/Amariless/Onyx">Download</a> · <a href="https://github.com/Amariless/Onyx-source">Source code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Inkling-releases"><img src="assets/screenshots/inkling.png" alt="Inkling"></a>
-      <h3><img src="assets/icons/inkling.png" width="24" align="top"> Inkling</h3>
-      <p>A notepad that opens in an instant, formats Markdown as you type, highlights code in 28 languages and never loses what you write, even if you never saved it.</p>
-      <p><b>Windows · Linux</b> — <a href="https://github.com/Amariless/Inkling-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Waypoint-Explorer"><img src="assets/covers/waypoint.png" alt="Waypoint Explorer: A fast file manager for Linux" width="100%"></a>
+      <p>Keeps related files grouped, lets you leave notes on files and rename any app on your system. With tabs, split view, quick search and archives that open like folders.</p>
+      <p><b>Linux</b><br><a href="https://github.com/Amariless/Waypoint-Explorer">Download</a> · <a href="https://github.com/Amariless/Waypoint-Explorer-source">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Atelier-releases"><img src="assets/screenshots/atelier.png" alt="Atelier"></a>
-      <h3><img src="assets/icons/atelier.png" width="24" align="top"> Atelier</h3>
-      <p>Music downloads and tagging, drawing, pre-production, a scene idea generator, focus timers, phone and folder sync, and system tools, all in one window.</p>
-      <p><b>Windows · Linux</b> — <a href="https://github.com/Amariless/Atelier-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Inkling"><img src="assets/covers/inkling.png" alt="Inkling: A tabbed notepad that never loses what you write" width="100%"></a>
+      <p>Opens in an instant, formats Markdown as you type and highlights code. Every note is saved moments after you stop typing, even if you never gave it a name.</p>
+      <p><b>Windows · Linux</b><br><a href="https://github.com/Amariless/Inkling">Download</a> · <a href="https://github.com/Amariless/Inkling-source">Source code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Amariless/Emojify-releases"><img src="assets/screenshots/emojify.png" alt="Emojify"></a>
-      <h3><img src="assets/icons/emojify.png" width="24" align="top"> Emojify</h3>
-      <p>Press Meta+., search in English or Spanish and the emoji is typed right where you were writing. Made for KDE Plasma 6.</p>
-      <p><b>Linux (KDE Plasma 6)</b> — <a href="https://github.com/Amariless/Emojify-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Emojify"><img src="assets/covers/emojify.png" alt="Emojify: Type any emoji with one shortcut" width="100%"></a>
+      <p>Press <kbd>Super</kbd>+<kbd>.</kbd>, type a word in English or Spanish, press <kbd>Enter</kbd>, and the emoji lands right where you were writing. Also kaomoji, symbols and your own texts, on KDE, GNOME, Cinnamon, XFCE, Hyprland, Windows and more.</p>
+      <p><b>Windows · Linux</b><br><a href="https://github.com/Amariless/Emojify">Download</a> · <a href="https://github.com/Amariless/Emojify-source">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="assets/icons/atelier-mobile.png" width="24" align="top"> Atelier Mobile</h3>
-      <p>Music downloads, a PDF and EPUB reader, expenses, quick notes, color palettes from photos and 3D textures from your camera. No accounts or ads.</p>
-      <p><b>Android 7.0+</b> — <a href="https://github.com/Amariless/atelier-mobile-releases">Download</a></p>
-      <br>
-      <h3><img src="assets/icons/wakeup.png" width="24" align="top"> Wake up</h3>
-      <p>Classes, schedules and assignments for the semester, with alarms you can only turn off by solving a challenge, and a daily limit for Reels and TikTok.</p>
-      <p><b>Android 8.0+</b> — <a href="https://github.com/Amariless/Wake-up-releases">Download</a></p>
+      <a href="https://github.com/Amariless/Socialite"><img src="assets/covers/socialite.png" alt="Socialite: Your chats and social apps in one window" width="100%"></a>
+      <p>WhatsApp, Telegram, Discord, Instagram and more than 35 others, always signed in. Separate profiles for work and personal life, and any website as one more app.</p>
+      <p><b>Windows · Linux</b><br><a href="https://github.com/Amariless/Socialite">Download</a> · <a href="https://github.com/Amariless/Socialite-source">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amariless/atelier-mobile-releases"><img src="assets/covers/atelier-mobile.png" alt="Atelier Mobile: Small everyday tools for Android, in one app" width="100%"></a>
+      <p>Expenses, quick notes, a document reader and scanner, a Pomodoro timer, music downloads, color palettes from photos and 3D textures from your camera. In English and Spanish.</p>
+      <p><b>Android</b><br><a href="https://github.com/Amariless/atelier-mobile-releases">Download</a> · <a href="https://github.com/Amariless/Atelier-Mobile-source">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amariless/Wake-up-releases"><img src="assets/covers/wakeup.png" alt="Wake up: A study planner with alarms you can't turn off half asleep" width="100%"></a>
+      <p>Classes, schedules and assignments for the semester, alarms that only stop when you solve a challenge, and a daily limit for Reels and TikTok.</p>
+      <p><b>Android</b><br><a href="https://github.com/Amariless/Wake-up-releases">Download</a></p>
     </td>
   </tr>
 </table>
 
----
+## Good to know
 
-<sub>The source code of these apps is private; their repositories only host the installers. Found a problem or have an idea? Each app's page has a short form for bugs, ideas and comments.</sub>
+- **Open source.** Every app except Wake up publishes its code, with the license in each repository.
+- **The download counter** adds up installers only, once a day, starting on December 24, 2026. Automatic update checks, signatures and other helper files are not counted. An update installed from inside an app downloads the same installer in some of them, so those can still be included.
+- **Found a problem or have an idea?** Each app's page has a short form for bugs, ideas and comments.
