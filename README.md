@@ -91,5 +91,5 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
 ## Good to know
 
 - **Open source.** Every app except Wake up publishes its code, with the license in each repository.
-- **The download counter** adds up installers only, once a day, starting on December 24, 2026. Automatic update checks, signatures and other helper files are not counted. An update installed from inside an app downloads the same installer in some of them, so those can still be included.
+- **The download counter** adds up installers only, once a day, starting on December 24, 2026. Automatic update checks, signatures and other helper files are not counted, and bots that download every file of a release are subtracted. An update installed from inside an app downloads the same installer in some of them, so those can still be included.
 - **Found a problem or have an idea?** Each app's page has a short form for bugs, ideas and comments.
