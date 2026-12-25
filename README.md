@@ -10,18 +10,18 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
 
 <div align="center">
 
-| | App | What it is | Windows | Linux | Android |
-|:-:|---|---|:-:|:-:|:-:|
-| <img src="assets/icons/sonora.png" width="36" alt=""> | [**Sonora**](https://github.com/Amariless/Sonora) | A music player for the songs you own | ✓ | ✓ | — |
-| <img src="assets/icons/atelier.png" width="36" alt=""> | [**Atelier**](https://github.com/Amariless/Atelier) | A workshop of tools for your computer | ✓ | ✓ | — |
-| <img src="assets/icons/linux-store.png" width="36" alt=""> | [**Linux Store**](https://github.com/Amariless/Linux-Store) | One store for everything you install on Linux | — | ✓ | — |
-| <img src="assets/icons/onyx.png" width="36" alt=""> | [**Onyx**](https://github.com/Amariless/Onyx) | Connected notes in plain Markdown files | ✓ | ✓ | ✓ |
-| <img src="assets/icons/waypoint.png" width="36" alt=""> | [**Waypoint Explorer**](https://github.com/Amariless/Waypoint-Explorer) | A fast file manager for Linux | — | ✓ | — |
-| <img src="assets/icons/inkling.png" width="36" alt=""> | [**Inkling**](https://github.com/Amariless/Inkling) | A tabbed notepad that never loses what you write | ✓ | ✓ | — |
-| <img src="assets/icons/emojify.png" width="36" alt=""> | [**Emojify**](https://github.com/Amariless/Emojify) | Type any emoji with one shortcut | ✓ | ✓ | — |
-| <img src="assets/icons/socialite.png" width="36" alt=""> | [**Socialite**](https://github.com/Amariless/Socialite) | Your chats and social apps in one window | ✓ | ✓ | — |
-| <img src="assets/icons/atelier-mobile.png" width="36" alt=""> | [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | Small everyday tools for Android, in one app | — | — | ✓ |
-| <img src="assets/icons/wakeup.png" width="36" alt=""> | [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | ✓ |
+| App | What it is | Windows | Linux | Android |
+|---|---|:-:|:-:|:-:|
+| <img src="assets/icons/sonora.png" width="28" align="top" alt=""> [**Sonora**](https://github.com/Amariless/Sonora) | A music player for the songs you own | ✓ | ✓ | — |
+| <img src="assets/icons/atelier.png" width="28" align="top" alt=""> [**Atelier**](https://github.com/Amariless/Atelier) | A workshop of tools for your computer | ✓ | ✓ | — |
+| <img src="assets/icons/linux-store.png" width="28" align="top" alt=""> [**Linux Store**](https://github.com/Amariless/Linux-Store) | One store for everything you install on Linux | — | ✓ | — |
+| <img src="assets/icons/onyx.png" width="28" align="top" alt=""> [**Onyx**](https://github.com/Amariless/Onyx) | Connected notes in plain Markdown files | ✓ | ✓ | ✓ |
+| <img src="assets/icons/waypoint.png" width="28" align="top" alt=""> [**Waypoint Explorer**](https://github.com/Amariless/Waypoint-Explorer) | A fast file manager for Linux | — | ✓ | — |
+| <img src="assets/icons/inkling.png" width="28" align="top" alt=""> [**Inkling**](https://github.com/Amariless/Inkling) | A tabbed notepad that never loses what you write | ✓ | ✓ | — |
+| <img src="assets/icons/emojify.png" width="28" align="top" alt=""> [**Emojify**](https://github.com/Amariless/Emojify) | Type any emoji with one shortcut | ✓ | ✓ | — |
+| <img src="assets/icons/socialite.png" width="28" align="top" alt=""> [**Socialite**](https://github.com/Amariless/Socialite) | Your chats and social apps in one window | ✓ | ✓ | — |
+| <img src="assets/icons/atelier-mobile.png" width="28" align="top" alt=""> [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | Small everyday tools for Android, in one app | — | — | ✓ |
+| <img src="assets/icons/wakeup.png" width="28" align="top" alt=""> [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | ✓ |
 
 </div>
 
