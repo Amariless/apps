@@ -20,6 +20,7 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
 | <img src="assets/icons/inkling.png" width="28" align="top" alt=""> [**Inkling**](https://github.com/Amariless/Inkling) | A tabbed notepad that never loses what you write | ✓ | ✓ | — |
 | <img src="assets/icons/emojify.png" width="28" align="top" alt=""> [**Emojify**](https://github.com/Amariless/Emojify) | Type any emoji with one shortcut | ✓ | ✓ | — |
 | <img src="assets/icons/socialite.png" width="28" align="top" alt=""> [**Socialite**](https://github.com/Amariless/Socialite) | Your chats and social apps in one window | ✓ | ✓ | — |
+| <img src="assets/icons/kalky.png" width="28" align="top" alt=""> [**Kalky**](https://github.com/Amariless/Kalky) | A complete calculator that stays calm | — | ✓ | — |
 | <img src="assets/icons/atelier-mobile.png" width="28" align="top" alt=""> [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | Small everyday tools for Android, in one app | — | — | ✓ |
 | <img src="assets/icons/wakeup.png" width="28" align="top" alt=""> [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | ✓ |
 
@@ -84,6 +85,13 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
       <a href="https://github.com/Amariless/Wake-up-releases"><img src="assets/covers/wakeup.png" alt="Wake up: A study planner with alarms you can't turn off half asleep" width="100%"></a>
       <p>Classes, schedules and assignments for the semester, alarms that only stop when you solve a challenge, and a daily limit for Reels and TikTok.</p>
       <p><b>Android</b><br><a href="https://github.com/Amariless/Wake-up-releases">Download</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amariless/Kalky"><img src="assets/covers/kalky.png" alt="Kalky: A complete calculator that stays calm" width="100%"></a>
+      <p>Opens as a simple calculator and grows with you: scientific functions, statistics, graphs, equations, conversions, currencies, money and dates. Its arithmetic is exact, and it can look like a calculator from the seventies.</p>
+      <p><b>Linux</b><br><a href="https://github.com/Amariless/Kalky">Download</a> · <a href="https://github.com/Amariless/Kalky-source">Source code</a></p>
     </td>
   </tr>
 </table>

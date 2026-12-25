@@ -18,9 +18,10 @@ APPS = {
     "Inkling": "4f7cff",
     "Emojify": "3b9eda",
     "Socialite": "6c5ce7",
+    "Kalky": "1f6f5c",
     "atelier-mobile-releases": "d9822b",
 }
-INSTALLERS = (".exe", ".appimage", ".deb", ".rpm", ".pacman", ".flatpak", ".apk", ".zip", ".tar.gz")
+INSTALLERS = (".exe", ".appimage", ".deb", ".rpm", ".pacman", ".flatpak", ".apk", ".zip", ".tar.gz", ".pkg.tar.zst")
 HELPERS = (".sig", ".sha256", ".zsync", ".blockmap")
 SKIP = ("source", "explorador-gtk")
 
