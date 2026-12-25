@@ -19,6 +19,7 @@ APPS = {
     "Emojify": "3b9eda",
     "Socialite": "6c5ce7",
     "Kalky": "1f6f5c",
+    "Dial-Settings": "0d6b5a",
     "atelier-mobile-releases": "d9822b",
 }
 INSTALLERS = (".exe", ".appimage", ".deb", ".rpm", ".pacman", ".flatpak", ".apk", ".zip", ".tar.gz", ".pkg.tar.zst")

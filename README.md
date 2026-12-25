@@ -21,6 +21,7 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
 | <img src="assets/icons/emojify.png" width="28" align="top" alt=""> [**Emojify**](https://github.com/Amariless/Emojify) | Type any emoji with one shortcut | ✓ | ✓ | — |
 | <img src="assets/icons/socialite.png" width="28" align="top" alt=""> [**Socialite**](https://github.com/Amariless/Socialite) | Your chats and social apps in one window | ✓ | ✓ | — |
 | <img src="assets/icons/kalky.png" width="28" align="top" alt=""> [**Kalky**](https://github.com/Amariless/Kalky) | A complete calculator that stays calm | — | ✓ | — |
+| <img src="assets/icons/dial-settings.png" width="28" align="top" alt=""> [**Dial Settings**](https://github.com/Amariless/Dial-Settings) | Every KDE Plasma setting in one place | — | ✓ | — |
 | <img src="assets/icons/atelier-mobile.png" width="28" align="top" alt=""> [**Atelier Mobile**](https://github.com/Amariless/atelier-mobile-releases) | Small everyday tools for Android, in one app | — | — | ✓ |
 | <img src="assets/icons/wakeup.png" width="28" align="top" alt=""> [**Wake up**](https://github.com/Amariless/Wake-up-releases) | A study planner with alarms you can't turn off half asleep | — | — | ✓ |
 
@@ -92,6 +93,11 @@ No ads and no accounts to create. Each app has its own page with downloads, inst
       <a href="https://github.com/Amariless/Kalky"><img src="assets/covers/kalky.png" alt="Kalky: A complete calculator that stays calm" width="100%"></a>
       <p>Opens as a simple calculator and grows with you: scientific functions, statistics, graphs, equations, conversions, currencies, money and dates. Its arithmetic is exact, and it can look like a calculator from the seventies.</p>
       <p><b>Linux</b><br><a href="https://github.com/Amariless/Kalky">Download</a> · <a href="https://github.com/Amariless/Kalky-source">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Amariless/Dial-Settings"><img src="assets/covers/dial-settings.png" alt="Dial Settings: Every KDE Plasma setting in one place" width="100%"></a>
+      <p>A settings window for KDE Plasma 6 that finds what your computer has and groups it by what it does. Theme previews, title bar buttons you drag, and undo for everything.</p>
+      <p><b>Linux with KDE</b><br><a href="https://github.com/Amariless/Dial-Settings">Download</a> · <a href="https://github.com/Amariless/Dial-Settings-source">Source code</a></p>
     </td>
   </tr>
 </table>
